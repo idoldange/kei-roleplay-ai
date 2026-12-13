@@ -7,7 +7,10 @@ the whole thing as a process that MCSS (the server panel this folder ships insid
 and stop.
 
 > Bot invite link:
-> **https://discord.com/oauth2/authorize?client_id=1546006920324849755**
+> **https://discord.com/oauth2/authorize?client_id=1579759403538587730**
+>
+> Source code:
+> **https://github.com/idoldange/kei-roleplay-ai**
 
 ---
 
@@ -174,7 +177,7 @@ temperature reading).
    - Invite it with the link below (or your own OAuth2 URL with `bot` + `applications.commands`
      and permission to read/send messages).
 
-   > **https://discord.com/oauth2/authorize?client_id=1546006920324849755**
+   > **https://discord.com/oauth2/authorize?client_id=1579759403538587730**
 
 4. **Point it at a model endpoint** by filling in `LM_BASE_URL`, `LM_API_KEY`, `MODEL_NAME`
    (and optionally `MODEL_LIST`).
