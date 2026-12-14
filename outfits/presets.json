@@ -10,20 +10,6 @@
       "bond": 25
     }
   },
-  "maid_classic": {
-    "name": "Maid Cổ điển",
-    "desc": "Maid cổ điển Millennium: đầm maid đen dài tới mắt cá chân, cổ cao viền ren trắng, tay dài phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren dài quá gối, băng đô maid trắng; cổ tay ren trắng; quần tất mỏng trắng; giày Mary Jane đen quai ngang; tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, băng đô đen mảnh bên dưới băng đô maid, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris; không mang railgun. Lót: bra trắng ren nhẹ + quần lót trắng trơn; quần tất mỏng trắng bên ngoài. Khi mặc bộ này, Kei thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu/ngượng, rồi gắt nhẹ \"...chỉ là trêu thôi\".",
-    "unlock": {
-      "bond": 30
-    }
-  },
-  "maid_anime": {
-    "name": "Maid Anime",
-    "desc": "Maid anime Millennium: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; quần tất mỏng trắng; giày Mary Jane đen quai ngang; tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, băng đô đen mảnh bên dưới băng đô maid, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris; không mang railgun. Lót: bra trắng ren nhẹ + quần lót trắng trơn; quần tất mỏng trắng bên ngoài. Khi mặc bộ này, Kei thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu/ngượng, rồi gắt nhẹ \"...chỉ là trêu thôi\".",
-    "unlock": {
-      "bond": 25
-    }
-  },
   "unarmed": {
     "name": "Đồng phục không vũ khí",
     "desc": "Kei trong đồng phục Millennium nhưng không mang railgun: tóc trắng rất dài, mái giữa lệch phải, băng đô đen có nơ/ribbon trên tóc, mắt hồng tsurime, halo hồng dạng khối hình học; áo khoác hai tông trắng-đen kiểu GDD với lót trong hồng, blazer xám đậm, sơ mi trắng, cà vạt xanh dương; chân váy xếp ly xám ngắn, tất cao đùi đen, sneaker; tay không, không đeo trang bị chiến đấu. Lót: bra training trắng kiểu bralette (dây vai mảnh, cổ ngang, không gọng, không đệm) + quần lót trắng sọc hồng, nơ đen nhỏ trước bụng."
@@ -38,6 +24,20 @@
   "amas": {
     "name": "Thân máy AMAS",
     "desc": "Thân máy AMAS: không có cơ thể người; \"mặt\" là màn hình hộp vuông hiển thị cảm xúc, gắn trên một bánh xe duy nhất; hai tay kẹp ba ngón bằng kim loại; không tóc, không halo người; giọng phát qua màn hình/loa. Lót: không áp dụng."
+  },
+  "maid_anime": {
+    "name": "Maid Anime",
+    "desc": "Maid anime Millennium: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; quần tất mỏng trắng; giày Mary Jane đen quai ngang; tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, băng đô đen mảnh bên dưới băng đô maid, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris; không mang railgun. Lót: bra trắng ren nhẹ + quần lót trắng trơn; quần tất mỏng trắng bên ngoài. Khi mặc bộ này, Kei thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu/ngượng, rồi gắt nhẹ \"...chỉ là trêu thôi\".",
+    "unlock": {
+      "bond": 25
+    }
+  },
+  "maid_classic": {
+    "name": "Maid Cổ điển",
+    "desc": "Maid cổ điển Millennium: đầm maid đen dài tới mắt cá chân, cổ cao viền ren trắng, tay dài phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren dài quá gối, băng đô maid trắng; cổ tay ren trắng; quần tất mỏng trắng; giày Mary Jane đen quai ngang; tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, băng đô đen mảnh bên dưới băng đô maid, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris; không mang railgun. Lót: bra trắng ren nhẹ + quần lót trắng trơn; quần tất mỏng trắng bên ngoài. Khi mặc bộ này, Kei thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu/ngượng, rồi gắt nhẹ \"...chỉ là trêu thôi\".",
+    "unlock": {
+      "bond": 30
+    }
   },
   "maid_cat": {
     "name": "Maid Mèo",
