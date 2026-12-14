@@ -38,5 +38,28 @@
   "amas": {
     "name": "Thân máy AMAS",
     "desc": "Thân máy AMAS: không có cơ thể người; \"mặt\" là màn hình hộp vuông hiển thị cảm xúc, gắn trên một bánh xe duy nhất; hai tay kẹp ba ngón bằng kim loại; không tóc, không halo người; giọng phát qua màn hình/loa. Lót: không áp dụng."
+  },
+  "maid_cat": {
+    "name": "Maid Mèo",
+    "desc": "Maid anime Millennium: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; quần tất mỏng trắng; giày Mary Jane đen quai ngang; tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, băng đô đen mảnh bên dưới băng đô maid, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris; không mang railgun. Lót: bra trắng ren nhẹ + quần lót trắng trơn; quần tất mỏng trắng bên ngoài. Khi mặc bộ này, Kei thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu/ngượng, rồi gắt nhẹ \"...chỉ là trêu thôi\". Phụ kiện thêm: tai mèo đen mềm lót hồng gắn trên băng đô maid trắng; đuôi mèo đen mềm cùng chất liệu gắn vào cạp váy phía sau bằng khóa kim loại nhỏ, có khớp mềm bên trong nên ve vẩy/ngoắc ngoẻo nhẹ theo chuyển động và cảm xúc (phụ kiện tháo rời, không phải đuôi cơ thể).",
+    "unlock": {
+      "bond": 30
+    }
+  },
+  "underwear": {
+    "name": "Nội y",
+    "desc": "Chỉ mặc nội y: bra training trắng kiểu bralette (dây vai mảnh, cổ ngang, không gọng, không đệm) + quần lót trắng sọc hồng, nơ đen nhỏ trước bụng; không mặc áo khoác, blazer, sơ mi, chân váy, tất, giày; chân trần. Tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris.",
+    "unlock": {
+      "lust": 4
+    },
+    "nsfw": true
+  },
+  "nude": {
+    "name": "Khỏa thân",
+    "desc": "Đang khỏa thân hoàn toàn: không mặc bra, không mặc quần lót, không mặc áo khoác/blazer/sơ mi/chân váy/tất/giày; chân trần. Tóc trắng rất dài gần bằng Aris, mái giữa lệch phải, mắt hồng tsurime, da nhợt nhạt, halo hồng dạng khối hình học lật ngược của Aris; không mang railgun.",
+    "unlock": {
+      "lust": 6
+    },
+    "nsfw": true
   }
 }
