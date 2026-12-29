@@ -88,3 +88,6 @@ logs/
 
 # Thu muc tam (asset Kei, download...)
 _tmp/
+
+# File local cho agent
+AGENTS.md
